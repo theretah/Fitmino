@@ -1,0 +1,50 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fitmino.API", "Fitmino.API\Fitmino.API.csproj", "{E1B59F30-2EC5-36DA-4539-7C0FC6253F7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fitmino.Application", "Fitmino.Application\Fitmino.Application.csproj", "{05ED6CE5-0A71-AF78-81AD-C1D2340B090F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fitmino.Domain", "Fitmino.Domain\Fitmino.Domain.csproj", "{9C8E9B89-7FB4-AAED-A454-F2C55A686F70}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fitmino.Infrastructure", "Fitmino.Infrastructure\Fitmino.Infrastructure.csproj", "{111D759D-D031-88A6-C19D-989B2E0822C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fitmino.Persistence", "Fitmino.Persistence\Fitmino.Persistence.csproj", "{DA66E3AF-4BE6-AA5C-B389-46D67FAC2564}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "fitmino.ui", "fitmino.ui", "{7974C77B-16DB-9479-2B78-07E9E4524FC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E1B59F30-2EC5-36DA-4539-7C0FC6253F7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1B59F30-2EC5-36DA-4539-7C0FC6253F7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1B59F30-2EC5-36DA-4539-7C0FC6253F7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1B59F30-2EC5-36DA-4539-7C0FC6253F7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05ED6CE5-0A71-AF78-81AD-C1D2340B090F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05ED6CE5-0A71-AF78-81AD-C1D2340B090F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05ED6CE5-0A71-AF78-81AD-C1D2340B090F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05ED6CE5-0A71-AF78-81AD-C1D2340B090F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C8E9B89-7FB4-AAED-A454-F2C55A686F70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C8E9B89-7FB4-AAED-A454-F2C55A686F70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C8E9B89-7FB4-AAED-A454-F2C55A686F70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C8E9B89-7FB4-AAED-A454-F2C55A686F70}.Release|Any CPU.Build.0 = Release|Any CPU
+		{111D759D-D031-88A6-C19D-989B2E0822C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{111D759D-D031-88A6-C19D-989B2E0822C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{111D759D-D031-88A6-C19D-989B2E0822C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{111D759D-D031-88A6-C19D-989B2E0822C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA66E3AF-4BE6-AA5C-B389-46D67FAC2564}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA66E3AF-4BE6-AA5C-B389-46D67FAC2564}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA66E3AF-4BE6-AA5C-B389-46D67FAC2564}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA66E3AF-4BE6-AA5C-B389-46D67FAC2564}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74100CA5-51BC-433F-8F0F-D37DD2345173}
+	EndGlobalSection
+EndGlobal
